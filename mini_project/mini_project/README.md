@@ -50,4 +50,4 @@ Description prompt tightened to enforce a 70-word target and listing-row-only fa
 
 ## Deployment
 Push the project to GitHub without `.streamlit/secrets.toml`; configure `GROQ_API_KEY` in Streamlit Community Cloud → App settings → Secrets. Deploy `app.py`.
-**Live App Link:** Add your deployed `https://....streamlit.app` URL after deployment.
+**Live App Link:** Add your deployed `[https://....streamlit.app](https://myaiportfolio44110003-3tnbvvdztiymhah8cxnmmc.streamlit.app/)` URL after deployment.
