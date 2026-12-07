@@ -1,0 +1,101 @@
+listing_id,locality,bhk,area_sqft,price_lakhs,furnishing,amenities
+RE001,Medavakkam,3,687,9.1,Semi,Power backup; CCTV; Lift; Gym
+RE002,OMR,1,824,13.9,Full,Water supply; Covered parking; Lift; Clubhouse; Swimming pool
+RE003,Anna Nagar,3,961,15.1,Unfurnished,24/7 security; CCTV; Children's play area; Power backup; Swimming pool; Modular kitchen
+RE004,Sholinganallur,1,1098,20.1,Semi,24/7 security; Gym; Lift; Balcony; Modular kitchen; Power backup; Clubhouse
+RE005,Porur,3,1235,20.3,Full,CCTV; Gym; Clubhouse
+RE006,Velachery,1,1372,25.5,Unfurnished,Garden; CCTV; Lift; Modular kitchen
+RE007,Perungudi,3,1509,18.9,Semi,Swimming pool; Power backup; Balcony; Rainwater harvesting; Covered parking
+RE008,T. Nagar,1,1646,14.2,Full,24/7 security; Swimming pool; Balcony; Power backup; Water supply; Covered parking
+RE009,OMR,3,1783,27.0,Unfurnished,Modular kitchen; CCTV; Swimming pool; Gym; Power backup; Garden; Covered parking
+RE010,Anna Nagar,1,1920,20.7,Semi,CCTV; Covered parking; Balcony
+RE011,Sholinganallur,3,2057,32.2,Full,Modular kitchen; Children's play area; Water supply; Clubhouse
+RE012,Porur,1,2194,24.3,Unfurnished,Modular kitchen; Gym; Rainwater harvesting; Children's play area; Swimming pool
+RE013,Velachery,3,2331,36.8,Semi,Gym; Water supply; Rainwater harvesting; Clubhouse; Power backup; 24/7 security
+RE014,Perungudi,1,618,7.0,Full,Lift; CCTV; Clubhouse; Rainwater harvesting; Children's play area; 24/7 security; Gym
+RE015,T. Nagar,3,755,8.7,Unfurnished,24/7 security; Covered parking; Children's play area
+RE016,Tambaram,1,892,13.4,Semi,Swimming pool; Modular kitchen; Garden; Gym
+RE017,Adyar,3,1029,14.3,Full,
+RE018,Sholinganallur,1,1166,20.7,Unfurnished,Power backup; Lift; Rainwater harvesting; Modular kitchen; Swimming pool; 24/7 security
+RE019,Porur,3,1303,20.8,Semi,Rainwater harvesting; Covered parking; Children's play area; Lift; Clubhouse; 24/7 security; Balcony
+RE020,Velachery,1,1440,26.1,Full,Clubhouse; Rainwater harvesting; Power backup
+RE021,Perungudi,3,1577,19.8,Unfurnished,Power backup; Balcony; Clubhouse; Garden
+RE022,T. Nagar,1,1714,14.6,Semi,Power backup; 24/7 security; Covered parking; CCTV; Modular kitchen
+RE023,Tambaram,3,1851,25.3,Full,Garden; Gym; Lift; Covered parking; CCTV; Water supply
+RE024,Adyar,1,1988,18.5,Unfurnished,Clubhouse; Balcony; CCTV; Power backup; 24/7 security; Rainwater harvesting; Water supply
+RE025,Medavakkam,3,2125,30.1,Semi,Balcony; Garden; Covered parking
+RE026,OMR,1,2262,36.9,Full,Clubhouse; 24/7 security; Rainwater harvesting; Garden
+RE027,Velachery,3,2399,37.4,Unfurnished,Rainwater harvesting; Modular kitchen; Clubhouse; Gym; Water supply
+RE028,Perungudi,1,686,7.7,Semi,Lift; Clubhouse; Power backup; Children's play area; CCTV; Garden
+RE029,T. Nagar,3,823,9.3,Full,Children's play area; Lift; Swimming pool; CCTV; Rainwater harvesting; Gym; Garden
+RE030,Tambaram,1,960,14.1,Unfurnished,Children's play area; Garden; Gym
+RE031,Adyar,3,1097,14.7,Semi,Covered parking; Modular kitchen; Lift; Balcony
+RE032,Medavakkam,1,1234,19.8,Full,Lift; 24/7 security; Power backup; Gym; Garden
+RE033,OMR,3,1371,28.7,Unfurnished,CCTV; Power backup; Rainwater harvesting; 24/7 security; Gym; Modular kitchen
+RE034,Anna Nagar,1,1508,24.7,Semi,Children's play area; Swimming pool; CCTV; Covered parking; 24/7 security; Rainwater harvesting; Balcony
+RE035,Sholinganallur,3,1645,18.4,Full,Children's play area; Swimming pool; Power backup
+RE036,T. Nagar,1,1782,15.1,Unfurnished,Swimming pool; Covered parking; Garden; Gym
+RE037,Tambaram,3,1919,26.1,Semi,Rainwater harvesting; CCTV; Lift; Garden; Children's play area
+RE038,Adyar,1,2056,18.9,Full,Rainwater harvesting; Balcony; Garden; Lift; Water supply; Swimming pool
+RE039,Medavakkam,3,2193,30.8,Unfurnished,24/7 security; Gym; Balcony; Covered parking; Water supply; CCTV; Clubhouse
+RE040,OMR,1,2330,37.7,Semi,Modular kitchen; CCTV; Children's play area
+RE041,Anna Nagar,3,617,19.0,Full,Balcony; Swimming pool; 24/7 security; Power backup
+RE042,Sholinganallur,1,754,7.5,Unfurnished,Rainwater harvesting; Lift; Covered parking; Gym; 24/7 security
+RE043,Porur,3,891,8.7,Semi,Covered parking; Gym; Clubhouse; Power backup; Modular kitchen; Swimming pool
+RE044,Velachery,1,1028,13.4,Full,Balcony; Children's play area; Garden; Lift; Power backup; Water supply; 24/7 security
+RE045,Adyar,3,1165,15.2,Unfurnished,Gym; Balcony; Modular kitchen
+RE046,Medavakkam,1,1302,20.3,Semi,Lift; Balcony; Covered parking; CCTV
+RE047,OMR,3,1439,29.6,Full,Swimming pool; Lift; Balcony; Children's play area; Modular kitchen
+RE048,Anna Nagar,1,1576,25.1,Unfurnished,Children's play area; Swimming pool; Power backup; Water supply; Rainwater harvesting; Gym
+RE049,Sholinganallur,3,1713,19.2,Semi,Lift; Swimming pool; Balcony; Water supply; Garden; Children's play area; Covered parking
+RE050,Porur,1,1850,13.1,Full,Modular kitchen; Gym; Swimming pool
+RE051,Velachery,3,1987,24.2,Unfurnished,24/7 security; Children's play area; Garden; Power backup
+RE052,Perungudi,1,2124,30.8,Semi,Gym; Covered parking; Clubhouse; Children's play area; Modular kitchen
+RE053,T. Nagar,3,2261,28.4,Full,CCTV; 24/7 security; Modular kitchen; Children's play area; Clubhouse; Rainwater harvesting
+RE054,OMR,1,2398,38.5,Unfurnished,Power backup; Modular kitchen; Children's play area; Gym; Garden; CCTV; Balcony
+RE055,Anna Nagar,3,685,19.6,Semi,Lift; 24/7 security; Power backup
+RE056,Sholinganallur,1,822,8.1,Full,Water supply; Children's play area; Covered parking; Modular kitchen
+RE057,Porur,3,959,9.2,Unfurnished,Covered parking; Swimming pool; CCTV; Clubhouse; Water supply
+RE058,Velachery,1,1096,14.0,Semi,CCTV; 24/7 security; Garden; Rainwater harvesting; Clubhouse; Covered parking
+RE059,Perungudi,3,1233,22.4,Full,24/7 security; Lift; Rainwater harvesting; Modular kitchen; Covered parking; Power backup; Gym
+RE060,T. Nagar,1,1370,19.1,Unfurnished,Gym; Water supply; CCTV
+RE061,Tambaram,3,1507,28.4,Semi,Modular kitchen; Power backup; Children's play area; 24/7 security
+RE062,Adyar,1,1644,23.4,Full,CCTV; Power backup; Lift; 24/7 security; Modular kitchen
+RE063,Sholinganallur,3,1781,19.9,Unfurnished,Modular kitchen; Water supply; Gym; Clubhouse; Garden; Lift
+RE064,Porur,1,1918,13.5,Semi,Modular kitchen; Lift; Rainwater harvesting; CCTV; Balcony; Children's play area; Covered parking
+RE065,Velachery,3,2055,24.8,Full,Balcony; Gym; Garden
+RE066,Perungudi,1,2192,31.6,Unfurnished,Lift; Gym; Balcony; 24/7 security
+RE067,T. Nagar,3,2329,29.0,Semi,Lift; Water supply; Balcony; Modular kitchen; Clubhouse
+RE068,Tambaram,1,616,17.6,Full,Clubhouse; Modular kitchen; Water supply; Children's play area; Lift; 24/7 security
+RE069,Adyar,3,753,19.2,Unfurnished,Rainwater harvesting; Covered parking; Lift; Power backup; Clubhouse; Swimming pool; Children's play area
+RE070,Medavakkam,1,890,7.6,Semi,Lift; Gym; Clubhouse
+RE071,OMR,3,1027,15.2,Full,Swimming pool; Children's play area; CCTV; Covered parking
+RE072,Velachery,1,1164,14.6,Unfurnished,Lift; Garden; CCTV; Power backup; Swimming pool
+RE073,Perungudi,3,1301,23.2,Semi,Gym; Lift; Children's play area; Modular kitchen; CCTV; Power backup
+RE074,T. Nagar,1,1438,19.6,Full,Water supply; CCTV; Children's play area; Lift; Swimming pool; Rainwater harvesting; Gym
+RE075,Tambaram,3,1575,29.1,Unfurnished,Modular kitchen; CCTV; Balcony
+RE076,Adyar,1,1712,23.8,Semi,Swimming pool; Modular kitchen; Balcony; 24/7 security
+RE077,Medavakkam,3,1849,18.2,Full,Garden; Gym; Swimming pool; 24/7 security; Rainwater harvesting
+RE078,OMR,1,1986,24.6,Unfurnished,Water supply; 24/7 security; Lift; Gym; Rainwater harvesting; Balcony
+RE079,Anna Nagar,3,2123,22.6,Semi,Power backup; Modular kitchen; Swimming pool; CCTV; Water supply; 24/7 security; Children's play area
+RE080,Sholinganallur,1,2260,29.3,Full,Gym; Balcony; Children's play area
+RE081,T. Nagar,3,2397,29.6,Unfurnished,Children's play area; Modular kitchen; Swimming pool; Water supply
+RE082,Tambaram,1,684,18.3,Semi,Power backup; Garden; Modular kitchen; Children's play area; Gym
+RE083,Adyar,3,821,19.7,Full,Modular kitchen; Water supply; Lift; Power backup; Balcony; Covered parking
+RE084,Medavakkam,1,958,8.2,Unfurnished,Clubhouse; Gym; Covered parking; Modular kitchen; Water supply; Children's play area; Swimming pool
+RE085,OMR,3,1095,16.0,Semi,24/7 security; Clubhouse; CCTV
+RE086,Anna Nagar,1,1232,13.5,Full,Garden; Water supply; Covered parking; Children's play area
+RE087,Sholinganallur,3,1369,22.2,Unfurnished,Power backup; Clubhouse; 24/7 security; Children's play area; Lift
+RE088,Porur,1,1506,18.0,Semi,Balcony; 24/7 security; Swimming pool; Power backup; Covered parking; Children's play area
+RE089,Velachery,3,1643,27.7,Full,Lift; Garden; CCTV; Gym; Power backup; Swimming pool; Water supply
+RE090,Adyar,1,1780,24.2,Unfurnished,24/7 security; Clubhouse; Lift
+RE091,Medavakkam,3,1917,18.9,Semi,Lift; CCTV; Power backup; Rainwater harvesting
+RE092,OMR,1,2054,25.4,Full,Balcony; Children's play area; CCTV; Garden; Rainwater harvesting
+RE093,Anna Nagar,3,2191,23.2,Unfurnished,Water supply; Modular kitchen; CCTV; Swimming pool; Lift; Clubhouse
+RE094,Sholinganallur,1,2328,29.9,Semi,Children's play area; Power backup; Lift; Gym; Rainwater harvesting; Balcony; Covered parking
+RE095,Porur,3,615,13.6,Full,Garden; Children's play area; Water supply
+RE096,Velachery,1,752,17.9,Unfurnished,Swimming pool; Water supply; Rainwater harvesting; Balcony
+RE097,Perungudi,3,889,25.0,Semi,24/7 security; Balcony; Swimming pool; Covered parking; CCTV
+RE098,T. Nagar,1,1026,7.4,Full,Swimming pool; CCTV; Covered parking; Water supply; Balcony; Clubhouse
+RE099,OMR,3,1163,16.9,Unfurnished,Balcony; Water supply; 24/7 security; CCTV; Power backup; Clubhouse; Children's play area
+RE100,Anna Nagar,1,1300,14.0,Semi,Power backup; Modular kitchen; Garden
