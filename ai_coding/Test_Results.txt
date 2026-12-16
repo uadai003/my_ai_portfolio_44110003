@@ -1,0 +1,10 @@
+test_negative_area (test_code.PriceTests.test_negative_area) ... ok
+test_negative_price (test_code.PriceTests.test_negative_price) ... ok
+test_nonfinite (test_code.PriceTests.test_nonfinite) ... ok
+test_normal (test_code.PriceTests.test_normal) ... ok
+test_zero_area (test_code.PriceTests.test_zero_area) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
