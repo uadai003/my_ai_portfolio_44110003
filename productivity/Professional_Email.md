@@ -2,6 +2,7 @@
 
 ## Prompt
 Draft a polite email to a technical trainer requesting re-evaluation of an updated AI portfolio. Include the repository link and register number.
+email : dubbarajesh88@gmail.com
 
 ## Draft (send only after uploading and reviewing)
 **Subject:** Request for AI Portfolio Re-evaluation – 44110003
